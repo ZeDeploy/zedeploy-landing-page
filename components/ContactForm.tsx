@@ -46,13 +46,18 @@ export default function ContactForm() {
   return (
     <section className="contact-section contact-form-section" id="contact-form">
       <div className="contact-container">
+        {/* Kicker-heading placed above the card, outside the split panel */}
+        <div className="contact-kicker-wrap">
+          <p className="form-kicker contact-kicker">Start Your Project</p>
+        </div>
+
         {/* Split-panel card: dark brand panel + light form panel */}
         <Reveal from="scale" delay={120}>
           <div className="form-wrapper">
             <div className="form-intro">
-              <p className="form-kicker">Start Your Project</p>
               <h2 className="form-title">
-                Get Started with <span className="form-title-highlight">ZeDeploy</span>
+                Get Started with<br />
+                <span className="form-title-highlight">ZeDeploy</span>
               </h2>
               <p className="form-lede">
                 Tell us what you&apos;re running — a single server, a growing

@@ -1,6 +1,11 @@
+import VideoBackground from "./VideoBackground";
+
 export default function Hero() {
   return (
     <section className="hero">
+      {/* Scroll-driven firefly video background behind the hero content */}
+      <VideoBackground videoSrc="/Fireflies_cropped.mp4" />
+
       {/* Soft glowing orbs behind the glass card — the card's backdrop
           blur diffuses them, which is what makes the frosted glass read
           as real glass (purely decorative) */}

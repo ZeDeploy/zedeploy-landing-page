@@ -168,13 +168,13 @@ a {
 
 .header {
 
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(78, 135, 84, 0.55);
 
-  backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(10px) saturate(140%);
 
-  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
 
-  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
 
@@ -250,7 +250,7 @@ nav {
 
 nav a {
 
-  color: var(--ink);
+  color: #ffffff;
 
   text-decoration: none;
 
@@ -314,7 +314,7 @@ nav a:not(.start-button)::after {
 
 nav a:not(.start-button):hover {
 
-  color: var(--gold);
+  color: #ffffff;
 
   transform: translateY(-2px);
 
@@ -334,7 +334,7 @@ nav a:not(.start-button):hover::after {
 
 .start-button {
 
-  background: #d4af37;
+  background: var(--yellow-gradient);
 
   color: var(--ink);
 
@@ -498,15 +498,15 @@ nav a:not(.start-button):hover::after {
 
 
 /* Scrolled state: once the visitor leaves the top, the bar deepens its
-   shadow (and glass) so it reads as floating above the sections below. */
+   shadow so it reads as floating above the sections below. */
 
 .header.is-scrolled {
 
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(78, 135, 84, 0.85);
 
-  border-bottom-color: rgba(255, 255, 255, 0.75);
+  border-bottom-color: rgba(0, 0, 0, 0.18);
 
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
 
 }
 
@@ -522,13 +522,9 @@ nav a:not(.start-button):hover::after {
 
 .hero {
 
-  background: var(--section-gradient);
+  /* Dark wash so video doesn't overwhelm — video element sits behind this */
 
-  /* Oversized gradient so background-position can pan it */
-
-  background-size: 200% 200%;
-
-  animation: zd-hero-pan 20s ease-in-out infinite alternate;
+  background: rgba(10, 26, 15, 0.25);
 
   padding: 8rem 2rem 6rem;
 
@@ -2770,11 +2766,21 @@ nav a:not(.start-button):hover::after {
 
 
 
-.contact-kicker {
+.contact-kicker-wrap {
+
+  text-align: center;
+
+  margin-bottom: 2.5rem;
+
+}
+
+
+
+.contact-kicker-wrap .form-kicker {
 
   display: inline-block;
 
-  font-size: 0.85rem;
+  font-size: 0.95rem;
 
   font-weight: 700;
 
@@ -2782,10 +2788,14 @@ nav a:not(.start-button):hover::after {
 
   text-transform: uppercase;
 
-  color: var(--gold);
+  color: #ffffff;
 
-  margin-bottom: 0.75rem;
+  margin-bottom: 0;
 
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: var(--yellow-gradient);
+  align-self: unset;
 }
 
 
@@ -3149,7 +3159,7 @@ nav a:not(.start-button):hover::after {
   line-height: 1.25;
   color: #ffffff;
   margin: 0;
-  white-space: nowrap;
+  overflow-wrap: normal;
 }
 
 /* Supporting copy under the gold rule: keeps the heading from floating

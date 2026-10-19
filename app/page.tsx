@@ -12,8 +12,8 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 export default function Home() {
   return (
     <>
-      <Header />
       <main>
+        <Header />
         <Hero />
         <Services />
         <Infrastructure />
