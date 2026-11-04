@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-// Opens a WhatsApp chat with +91 7510936939
-const WHATSAPP_URL = "https://wa.me/917510936939";
+// Opens a WhatsApp chat with +91 8075008127
+const WHATSAPP_URL = "https://wa.me/918075008127";
 
 // Visible from the moment the page loads (previously it required a 160px
 // scroll first, which left it invisible at the top of the home page —
