@@ -60,8 +60,8 @@ export default function Contact() {
   return (
     <section className="contact-section" id="contact-info">
       <div className="contact-container">
-        <Reveal>
-          <p className="contact-kicker">Get In Touch</p>
+        <Reveal from="up">
+          <span className="contact-kicker">Get In Touch</span>
         </Reveal>
         <Reveal delay={80}>
           <h2 className="contact-title">Let&apos;s Build Something Great</h2>

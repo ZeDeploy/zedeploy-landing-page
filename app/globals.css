@@ -652,6 +652,40 @@ nav a:not(.start-button):hover::after {
 
   -webkit-backdrop-filter: blur(24px) saturate(160%);
 
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s ease;
+
+  cursor: pointer;
+
+}
+
+.hero-container:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    0 32px 80px rgba(196, 186, 2, 0.25),
+    0 0 25px rgba(228, 220, 60, 0.12);
+}
+
+@keyframes hero-card-glow {
+  0%, 100% {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.5),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      0 32px 80px rgba(196, 186, 2, 0.25),
+      0 0 25px rgba(228, 220, 60, 0.12);
+  }
+  50% {
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.55),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.12),
+      0 34px 85px rgba(196, 186, 2, 0.3),
+      0 0 35px rgba(228, 220, 60, 0.18);
+  }
+}
+
+.hero-container:hover {
+  animation: hero-card-glow 2s ease-in-out infinite;
 }
 
 
@@ -1170,6 +1204,26 @@ nav a:not(.start-button):hover::after {
 
   }
 
+}
+
+@keyframes firefly-flicker {
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(0.9);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
 }
 
 
@@ -2740,16 +2794,25 @@ nav a:not(.start-button):hover::after {
 
 }
 
-
-
 /* The contact-form section's own backdrop: light grey so the green
-
    card stands apart from the white Get In Touch section above it. */
-
 .contact-form-section {
-
   background: #f0f0f0;
+}
 
+/* Get In Touch badge — yellow gradient pill matching the "Get Started"
+   button styling in the header, but larger and bolder. */
+.contact-kicker {
+  display: inline-block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 2rem;
+  padding: 0.5rem 1.4rem;
+  border-radius: 999px;
+  background: var(--yellow-gradient);
 }
 
 
