@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const LAST_UPDATED = "12 October 2026";
 
 const CONTACT_EMAIL = "info.zedeploy@gmail.com";
-const CONTACT_PHONES = ["+91 7510936939", "+91 8075008127"];
+const CONTACT_PHONES = ["+91 8075008127", "+91 7510936939"];
 
 /** Table of contents — every id must match a section id below. */
 const sections = [
