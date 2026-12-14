@@ -3,7 +3,7 @@ import TiltCard from "./TiltCard";
 
 // Contact details rendered on the card row
 const EMAIL = "info.zedeploy@gmail.com";
-const PHONES = ["+91 7510936939", "+91 6238825928"];
+const PHONES = ["+91 7510936939", "+91 8075008127"];
 const LOCATIONS = "Kochi";
 
 function MailIcon() {
